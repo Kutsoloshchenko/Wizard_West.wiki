@@ -1,1 +1,1 @@
-Welcome to the Ducking_ork_hunt wiki!
+Welcome to the Wizard West: Spellslinger wiki!
